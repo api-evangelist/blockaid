@@ -64,6 +64,166 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Blockaid is a company surfaced as a portfolio company of greylock, gv, ribbit-capital and added to the API Evangelist network as a stub for enrichment. Sector: fintech. This profile is a lead awaiting the enrichment pipeline.
+Blockaid is a web3 security platform that detects and prevents scams, fraud, financial risk, and smart-contract exploits in real time. Its API scans transactions, addresses, tokens, dApp sites, and signed messages across EVM chains, Solana, Bitcoin, Stellar, Sui, Starknet, Tron, and Hedera, returning a risk verdict that wallets, exchanges, and marketplaces (MetaMask, Coinbase, Uniswap, OpenSea) use to block malicious activity before a user signs. Products include End User Protection, Onchain Monitoring, Crypto Fraud Prevention, the Cosigner policy engine, and compliance Risk Exposure. Backed by Greylock, GV, and Ribbit Capital.
 
-Backed by: greylock, gv, ribbit-capital — https://blockaid.io
+**Areas:** Company · Fintech · Web3 Security · Blockchain · Cryptocurrency · Fraud Prevention · Transaction Scanning · Wallet Security · Compliance · Threat Detection
+
+## Blockaid on APIs.io
+
+Everything profiled for Blockaid is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/blockaid/](https://apis.io/providers/blockaid/)** — or go straight to one of the APIs or properties below.
+
+### APIs (23)
+
+- [Blockaid Asset Management API](https://apis.io/apis/blockaid/blockaid-asset-management-api/) — The Asset Management API from Blockaid — 6 operation(s) for asset management.
+- [Blockaid Audit Logs API](https://apis.io/apis/blockaid/blockaid-audit-logs-api/) — The Audit Logs API from Blockaid — 1 operation(s) for audit logs.
+- [Blockaid Bitcoin API](https://apis.io/apis/blockaid/blockaid-bitcoin-api/) — The Bitcoin API from Blockaid — 3 operation(s) for bitcoin.
+- [Blockaid Chain Agnostic API](https://apis.io/apis/blockaid/blockaid-chain-agnostic-api/) — The Chain Agnostic API from Blockaid — 2 operation(s) for chain agnostic.
+- [Blockaid Cosigner API](https://apis.io/apis/blockaid/blockaid-cosigner-api/) — The cosigner API from Blockaid — 6 operation(s) for cosigner.
+- [Blockaid Crypto Fraud Prevention API](https://apis.io/apis/blockaid/blockaid-crypto-fraud-prevention-api/) — The Crypto Fraud Prevention API from Blockaid — 1 operation(s) for crypto fraud prevention.
+- [Blockaid Enrichment API](https://apis.io/apis/blockaid/blockaid-enrichment-api/) — The Enrichment API from Blockaid — 3 operation(s) for enrichment.
+- [Blockaid EVM API](https://apis.io/apis/blockaid/blockaid-evm-api/) — The EVM API from Blockaid — 14 operation(s) for evm.
+- [Blockaid external api integrations API](https://apis.io/apis/blockaid/blockaid-external-api-integrations-api/) — The external api integrations API from Blockaid — 2 operation(s) for external api integrations.
+- [Blockaid External API](https://apis.io/apis/blockaid/blockaid-external-api/) — The external API from Blockaid — 1 operation(s) for external.
+- [Blockaid Hedera API](https://apis.io/apis/blockaid/blockaid-hedera-api/) — The Hedera API from Blockaid — 2 operation(s) for hedera.
+- [Blockaid Metrics API](https://apis.io/apis/blockaid/blockaid-metrics-api/) — The Metrics API from Blockaid — 3 operation(s) for metrics.
+- [Blockaid Monitors API](https://apis.io/apis/blockaid/blockaid-monitors-api/) — The Monitors API from Blockaid — 3 operation(s) for monitors.
+- [Blockaid Organization Risk Config API](https://apis.io/apis/blockaid/blockaid-organization-risk-config-api/) — The Organization Risk Config API from Blockaid — 1 operation(s) for organization risk config.
+- [Blockaid Report API](https://apis.io/apis/blockaid/blockaid-report-api/) — The Report API from Blockaid — 3 operation(s) for report.
+- [Blockaid Scan Feedback API](https://apis.io/apis/blockaid/blockaid-scan-feedback-api/) — The Scan Feedback API from Blockaid — 1 operation(s) for scan feedback.
+- [Blockaid Site API](https://apis.io/apis/blockaid/blockaid-site-api/) — The Site API from Blockaid — 2 operation(s) for site.
+- [Blockaid Solana API](https://apis.io/apis/blockaid/blockaid-solana-api/) — The Solana API from Blockaid — 3 operation(s) for solana.
+- [Blockaid Starknet API](https://apis.io/apis/blockaid/blockaid-starknet-api/) — The Starknet API from Blockaid — 2 operation(s) for starknet.
+- [Blockaid Stellar API](https://apis.io/apis/blockaid/blockaid-stellar-api/) — The Stellar API from Blockaid — 3 operation(s) for stellar.
+- [Blockaid Sui API](https://apis.io/apis/blockaid/blockaid-sui-api/) — The Sui API from Blockaid — 3 operation(s) for sui.
+- [Blockaid Token API](https://apis.io/apis/blockaid/blockaid-token-api/) — The Token API from Blockaid — 10 operation(s) for token.
+- [Blockaid Tron API](https://apis.io/apis/blockaid/blockaid-tron-api/) — The Tron API from Blockaid — 2 operation(s) for tron.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Blockaid Token Webhooks](https://apis.io/asyncapis/blockaid/blockaid-token-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [blockaid](https://apis.io/servers/blockaid/blockaid/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Blockaid Agentic Access](https://apis.io/agentic-access/blockaid/blockaid-agentic-access/)
+
+#### Collections (23)
+
+Postman and Open Collection request collections.
+
+- [Blockaid Asset Management API](https://apis.io/collections/blockaid/open-blockaid-asset-management-api/)
+- [Blockaid Asset Management Audit Logs API](https://apis.io/collections/blockaid/open-blockaid-audit-logs-api/)
+- [Blockaid Asset Management Bitcoin API](https://apis.io/collections/blockaid/open-blockaid-bitcoin-api/)
+- [Blockaid Asset Management Chain Agnostic API](https://apis.io/collections/blockaid/open-blockaid-chain-agnostic-api/)
+- [Blockaid Asset Management cosigner API](https://apis.io/collections/blockaid/open-blockaid-cosigner-api/)
+- [Blockaid Asset Management Crypto Fraud Prevention API](https://apis.io/collections/blockaid/open-blockaid-crypto-fraud-prevention-api/)
+- [Blockaid Asset Management Enrichment API](https://apis.io/collections/blockaid/open-blockaid-enrichment-api/)
+- [Blockaid Asset Management EVM API](https://apis.io/collections/blockaid/open-blockaid-evm-api/)
+- [Blockaid Asset Management external API](https://apis.io/collections/blockaid/open-blockaid-external-api/)
+- [Blockaid Asset Management external api integrations API](https://apis.io/collections/blockaid/open-blockaid-external-api-integrations-api/)
+- [Blockaid Asset Management Hedera API](https://apis.io/collections/blockaid/open-blockaid-hedera-api/)
+- [Blockaid Asset Management Metrics API](https://apis.io/collections/blockaid/open-blockaid-metrics-api/)
+- [Blockaid Asset Management Monitors API](https://apis.io/collections/blockaid/open-blockaid-monitors-api/)
+- [Blockaid Asset Management Organization Risk Config API](https://apis.io/collections/blockaid/open-blockaid-organization-risk-config-api/)
+- [Blockaid Asset Management Report API](https://apis.io/collections/blockaid/open-blockaid-report-api/)
+- [Blockaid Asset Management Scan Feedback API](https://apis.io/collections/blockaid/open-blockaid-scan-feedback-api/)
+- [Blockaid Asset Management Site API](https://apis.io/collections/blockaid/open-blockaid-site-api/)
+- [Blockaid Asset Management Solana API](https://apis.io/collections/blockaid/open-blockaid-solana-api/)
+- [Blockaid Asset Management Starknet API](https://apis.io/collections/blockaid/open-blockaid-starknet-api/)
+- [Blockaid Asset Management Stellar API](https://apis.io/collections/blockaid/open-blockaid-stellar-api/)
+- [Blockaid Asset Management Sui API](https://apis.io/collections/blockaid/open-blockaid-sui-api/)
+- [Blockaid Asset Management Token API](https://apis.io/collections/blockaid/open-blockaid-token-api/)
+- [Blockaid Asset Management Tron API](https://apis.io/collections/blockaid/open-blockaid-tron-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Blockaid Openapi Overlay](https://apis.io/overlays/blockaid/blockaid-openapi-overlay/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Blockaid Authentication](https://apis.io/security/blockaid/blockaid-authentication/)
+- [Blockaid Domain Security](https://apis.io/security/blockaid/blockaid-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://blockaid.io)
+- [Documentation](https://docs.blockaid.io/docs/introduction)
+- [API reference](https://docs.blockaid.io/reference/openapi-schema)
+- [Support](https://blockaid.io/contact)
+- [Blog](https://blockaid.io/blog)
+- [Terms of service](https://www.blockaid.io/legal/terms-of-use)
+- [Privacy policy](https://www.blockaid.io/legal/privacy-policy)
+- [GitHub](https://github.com/blockaid-official)
+- [Status](https://status.blockaid.io)
+
+## API Evangelist rating
+
+**Kin Score 35.7** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 59.5 |
+| Contract governance | 4.5 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 28.0 |
+| Access clarity | 21.1 |
+
+**Agent readiness 30.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 22.3** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/blockaid/](https://apis.io/providers/blockaid/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Blockaid: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/blockaid/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
