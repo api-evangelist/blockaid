@@ -120,6 +120,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Blockaid Agentic Access](https://apis.io/agentic-access/blockaid/blockaid-agentic-access/)
 
+#### JSON Schema (93)
+
+The data models the API reads and writes.
+
+- [AddressRequest](https://apis.io/schemas/blockaid/blockaid-address-request/)
+- [AddressResponse](https://apis.io/schemas/blockaid/blockaid-address-response/)
+- [AddressValidation](https://apis.io/schemas/blockaid/blockaid-address-validation/)
+- [API Call Action](https://apis.io/schemas/blockaid/blockaid-apicall-action/)
+- [API Filters](https://apis.io/schemas/blockaid/blockaid-apifilters/)
+- [Audit Log Search Request](https://apis.io/schemas/blockaid/blockaid-audit-log-search-request/)
+- [Audit Log Search Response](https://apis.io/schemas/blockaid/blockaid-audit-log-search-response/)
+- [Request](https://apis.io/schemas/blockaid/blockaid-bitcoin-address-scan-request-schema/)
+- [AddressScanResponseSchema](https://apis.io/schemas/blockaid/blockaid-bitcoin-address-scan-response-schema/)
+- [AppealRequest[Annotated[RequestSchemaType[ChainSchema, Annotated[NewType, SkipValidation, PlainSerializer, GetPydanticSchema], Annotated[str, SkipValidation, PlainSerializer, GetPydanticSchema], Annotated[set[Options], FieldInfo(annotation=NoneType, required=False, default={<Options.validation: ''validation''>, <Options.simulation: ''simulation''>}, title=''Options'', description=''List of options to include in the response\n- `Options.validation`: Include Options.validation output in the response\n\n- `Options.simulation`: Include Options.simulation output in the response\n'', metadata=[MinLen(min_length=1)])]], FieldInfo(annotation=NoneType, required=True, title=''Transaction Request'', json_schema_extra={''docs_api_name'': ''TransactionScanRequest''})]]](https://apis.io/schemas/blockaid/blockaid-bitcoin-report-transaction-request/)
+- [Request](https://apis.io/schemas/blockaid/blockaid-bitcoin-transaction-scan-request/)
+- [Response](https://apis.io/schemas/blockaid/blockaid-bitcoin-transaction-scan-response/)
+- [BulkExportJobRequest](https://apis.io/schemas/blockaid/blockaid-bulk-export-job-request/)
+- [BulkExportJobStatusResponse](https://apis.io/schemas/blockaid/blockaid-bulk-export-job-status-response/)
+- [Call Contract Action](https://apis.io/schemas/blockaid/blockaid-call-contract-action/)
+- [CosignerExternalResponse](https://apis.io/schemas/blockaid/blockaid-cosigner-external-response/)
+- [CosignerPage[CosignerExternalResponse]](https://apis.io/schemas/blockaid/blockaid-cosigner-page-cosigner-external-response/)
+- [CreateCosignerExternalRequest](https://apis.io/schemas/blockaid/blockaid-create-cosigner-external-request/)
+- [DomainResponse](https://apis.io/schemas/blockaid/blockaid-domain-response/)
+- [EnrichmentRequest](https://apis.io/schemas/blockaid/blockaid-enrichment-request/)
+- [EvaluateHistoricalDataResponse](https://apis.io/schemas/blockaid/blockaid-evaluate-historical-data-response/)
+- [EvaluateTransactionRequest](https://apis.io/schemas/blockaid/blockaid-evaluate-transaction-request/)
+- [EvaluateTransactionResponse](https://apis.io/schemas/blockaid/blockaid-evaluate-transaction-response/)
+- [GenericReportRequest](https://apis.io/schemas/blockaid/blockaid-generic-report-request/)
+- [AddressScanRequestSchema](https://apis.io/schemas/blockaid/blockaid-hedera-address-scan-request-schema/)
+- …and 68 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Blockaid Context](https://apis.io/jsonld/blockaid/blockaid-context/)
+
 #### Collections (23)
 
 Postman and Open Collection request collections.
@@ -154,6 +191,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Blockaid Openapi Overlay](https://apis.io/overlays/blockaid/blockaid-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Blockaid API Rules](https://apis.io/rules/blockaid/blockaid-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -177,18 +220,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 59.5 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
+| Contract quality | 61.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 28.0 |
-| Access clarity | 21.1 |
+| Access clarity | 27.7 |
 
-**Agent readiness 30.0** — agent-ready
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,7 +244,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -211,8 +254,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/blockaid/](https://apis.io/providers/blockaid/).
 
