@@ -204,6 +204,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Blockaid Authentication](https://apis.io/security/blockaid/blockaid-authentication/)
 - [Blockaid Domain Security](https://apis.io/security/blockaid/blockaid-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Blockaid Plans Pricing](https://apis.io/plans/blockaid/blockaid-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
